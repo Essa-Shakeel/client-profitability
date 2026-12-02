@@ -1,0 +1,14 @@
+{
+  "name": "client-profitability",
+  "version": "1.0.0",
+  "description": "For agencies and service firms: which clients actually make you money per hour?",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/client-profitability/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Labour cost per client from logged hours and each team member's cost per hour",
+    "Profit, margin and effective revenue per hour for every client",
+    "Clients ranked by margin, with any below your target flagged",
+    "Unmatched time entries are counted and never billed to a client",
+    "Saves your lists in your browser; nothing is sent anywhere"
+  ],
+  "how": "Labour cost is `hours x cost per hour` for each team member on a client, plus direct expenses. Profit is `monthly fee - cost`, margin is `profit / fee`, and revenue per hour is `fee / hours logged`.",
+  "topics": ["agency", "profitability", "freelance", "small-business", "budgeting"]
+}
